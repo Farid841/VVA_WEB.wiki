@@ -53,3 +53,15 @@ des vacanciers.
 Les objectifs de cette gestion sont de proposer les hébergements, d'assurer la prise de
 réservation ainsi que son suivi et de connaître les disponibilités de chaque village. L'objectif est
 d'effectuer un suivi précis des habitudes des villageois.
+
+La nouvelle application devra permettre :
+* la gestion des accès en fonction du compte de l'utilisateur connecte (vacanciers,
+gestionnaire, administrateur);
+* la consultation des hébergements;
+* l'enregistrement des réservations;
+*la consultation de l'état des réservations;
+*l'enregistrement et le suivi des étapes d'une réservation;
+Vous êtes chargé avec la société en charge de l'informatique des villages de l'association VVA,
+de réaliser l'application RESA destinée à gérer les réservations des hébergements proposés. Vous
+pouvez bien entendu poser à l'équipe pédagogique toutes les questions nécessaires pour la
+réalisation de l'application.
