@@ -65,3 +65,23 @@ Vous êtes chargé avec la société en charge de l'informatique des villages de
 de réaliser l'application RESA destinée à gérer les réservations des hébergements proposés. Vous
 pouvez bien entendu poser à l'équipe pédagogique toutes les questions nécessaires pour la
 réalisation de l'application.
+
+### TRAVAIL A FAIRE
+1) Développez l'application qui répondra au cahier des charges et utilisera la base de
+données tirée du schéma fourni en annexe. Cette application devra être terminée
+pour le 3 décembre 2021.
+2) Pour début 3 décembre 2021, à partir du contexte VVA vous réfléchirez à un
+second projet d'application répondant à un besoin de votre choix. Pour ce projet,
+vous présenterez un diagramme de cas d'utilisation ainsi que le MCD représentant
+la base de données que vous envisagez d'utiliser. Les 2 projets doivent porter sur
+des architectures de programmation différentes : l'un doit être fait en lient
+léger (ex : application web), et l'autre en client lourd (exemple : application C#)
+Documents Fournis
+* La présentation du projet
+* Le contexte de l'application RESA;
+* Le cahier des spécifications fonctionnelles de l'application RESA;
+* Le schéma entité association et le schéma relationnel de la base de données au format
+Win'Design 15.0 de l'application RESA. Vous pourrez générer le script SQL qui vous
+permettra d'implémenter votre base de données. Vous êtes libre du choix du SGBDR.
+
+## 3. ANNEXE 1 : Architecture de l'application LOC MASUA
