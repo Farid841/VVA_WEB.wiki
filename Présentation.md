@@ -33,3 +33,23 @@ Les responsables de VVA ont également découvert de nouveaux produits phares mi
 progressivement en France, des nouveautés en matière d'hébergements, de restauration et de défis
 sportifs. Le patrimoine de Pelvoux et de Vallouise, où sont implantés deux villages à la gestion commune,
 font figure de modèle et **le site de Pelvoux est déclaré site pilote de l'association**.
+
+
+## 2. Présentation du projet
+
+Les services centraux de l'association VVA se sont penches sur la gestion des hébergements
+des différents villages. La gestion des réservations est assure en interne par les employés (titulaires
+ou saisonniers) du service LOCATION (le service loue soit des chalets, des appartements ou des
+studios ). Ce service propose les hébergements, gère le suivi de la réservation et assure un accueil
+individualise a chaque arrivée de vacanciers. L'architecture globale de l'application est présentée en
+annexe 1.
+
+Pour améliorer la gestion des hébergements et des réservations et ainsi améliorer la qualité de
+service tout en respectant les engagements de VVA, il a été décidé de reprendre l'organisation de la
+gestion des enregistrements de réservations. L'application informatique actuelle s'appuie sur des outils
+dépassés. Elle ne permet pas l'inventaire des hébergements et la gestion au plus près des réservations
+des vacanciers.
+
+Les objectifs de cette gestion sont de proposer les hébergements, d'assurer la prise de
+réservation ainsi que son suivi et de connaître les disponibilités de chaque village. L'objectif est
+d'effectuer un suivi précis des habitudes des villageois.
