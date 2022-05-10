@@ -86,9 +86,10 @@ permettra d'implémenter votre base de données. Vous êtes libre du choix du SG
 
 ## 3. ANNEXE 1 : Architecture de l'application LOC MASUA
 
-
-///////////
-
+Le vacancier s'inscrit à l'association via l'application INS_VVA qui met à jour la table COMPTE.
+* L'application ACT_VVA gère les activités proposées aux vacanciers.
+* L'application FAC_VVA gère la facturation des prestations.
+* L'application RESA_VA gère la réservation des hébergements.
 
 ## 4. ANNEXE 2 : Les engagements de VVA
 
